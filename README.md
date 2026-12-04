@@ -29,5 +29,5 @@ I specialize in transforming complex datasets into clear, actionable business in
 
 ---
 ### 📫 Connect With Me
-* **LinkedIn:** [Connect on LinkedIn]([https://www.linkedin.com/in/your-name-here/](https://www.linkedin.com/in/tun-aung-lin-a30224196?utm_source=share_via&utm_content=profile&utm_medium=member_android))
+* **LinkedIn:** [Connect on LinkedIn]([https://www.linkedin.com/in/your-name-here/](https://www.linkedin.com/in/tun-aung-lin-a30224196?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 * **Email:** tunaunglin152@gmail.com
